@@ -1,0 +1,43 @@
+body {
+  background-image: url(../img/back.png);
+  background-size: cover;
+}
+
+#grades-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  background-image: url(../img/purple-bg.png);
+  background-size: cover;
+}
+#grades-table th,
+#grades-table td {
+  border: 2px solid #333;
+  padding: 6px;
+}
+
+.pill {
+  display: inline-block;
+  padding: 8px 18px;
+  background: rgb(111, 60, 179);
+  color: beige;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+nav a.active {
+  font-weight: 700;
+  background: #F6E3A1;
+  border-radius: 6px;
+}
+
+.cover {
+  width: 200px;
+  max-width: 100%;   /* на узком экране не вылезет за край */
+  aspect-ratio: 1;   /* всегда квадрат */
+  object-fit: cover;
+  vertical-align: top;
+}
+
+.roman  { list-style-type: upper-roman; }
+.square { list-style-type: square; }
