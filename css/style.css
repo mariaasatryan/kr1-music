@@ -33,11 +33,41 @@ nav a.active {
 
 .cover {
   width: 200px;
-  max-width: 100%;   /* на узком экране не вылезет за край */
-  aspect-ratio: 1;   /* всегда квадрат */
+  max-width: 100%;
+  aspect-ratio: 1;
   object-fit: cover;
   vertical-align: top;
 }
 
 .roman  { list-style-type: upper-roman; }
 .square { list-style-type: square; }
+
+.logo { width: 48px; }
+.btn-spotify {
+  display: inline-block;
+  padding: 4px 14px;
+  background: rgb(30, 215, 96);
+  color: black;
+  border-radius: 20px;
+  text-decoration: none;
+}
+
+.warning { color: red; font-weight: bold; }
+
+#grades-table caption {
+  caption-side: top;
+  text-align: center;
+  font-weight: bold;
+  padding: 12px;
+  color: inherit;
+}
+
+.girl { width: 600px; }
+.heart { width: 60px; }
+.meme-thumb { display: block; width: 100px; margin: 0 auto; }
+
+.top { padding: 8px; border-radius: 20px; }
+.top a { text-decoration: none; }
+.top-1 { background-color: rgb(169, 206, 255); }
+.top-2 { background-color: rgb(255, 169, 229); }
+.top-3 { background-color: rgb(169, 255, 213); }
