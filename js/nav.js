@@ -2,6 +2,7 @@ const pages = [
   { href: "index.html",       title: "Главная" },
   { href: "index.html#mytop", title: "МойТоп" },
   { href: "tracks.html",      title: "Подборка" },
+  { href: "program.html",     title: "Я и программа" },
   { href: "forms.html",       title: "Связь" },
   { href: "passport.html",    title: "Паспорт" },
   { href: "task.html",        title: "Задача" }
