@@ -13,44 +13,104 @@
 
   <main class="container">
     <h1>Форма</h1>
-    <h3>Обратная связь</h3>
-    <form action="https://www.bing.com/search?" target="_blank">
+        <h2 class="mt-4">Обратная связь</h2>
+    <form class="card p-4 mb-4" action="https://www.bing.com/search" target="_blank">
       <input type="hidden" name="q" value="Контакты с сайта о мелодиях для работы и учебы">
-      <p>Фамилия: <input type="text" name="last_name" value="Асатрян"></p>
-      <p>Имя: <input type="text" name="first_name" value="Мария"></p>
-      <p>Группа: <input type="text" name="group" value="БМБ2507"></p>
-      <p>Мобильный телефон: <input type="tel" name="phone" value="+79001234567"></p>
-      <p>Электронная почта: <input type="email" name="email" value="maria@example.com"></p>
-      <p>Дата отправки: <input type="date" name="send_date" value="2026-10-21"></p>
-      <p>
-        <input type="submit" value="Отправить">
-        <input type="reset" value="Сбросить">
-      </p>
+      <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <label for="last_name" class="form-label">Фамилия</label>
+          <input type="text" class="form-control" id="last_name" name="last_name" value="Асатрян">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="first_name" class="form-label">Имя</label>
+          <input type="text" class="form-control" id="first_name" name="first_name" value="Мария">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="group" class="form-label">Группа</label>
+          <input type="text" class="form-control" id="group" name="group" value="БМБ2507">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="phone" class="form-label">Мобильный телефон</label>
+          <input type="tel" class="form-control" id="phone" name="phone" value="+79001234567">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="email" class="form-label">Электронная почта</label>
+          <input type="email" class="form-control" id="email" name="email" value="maria@example.com">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="send_date" class="form-label">Дата отправки</label>
+          <input type="date" class="form-control" id="send_date" name="send_date" value="2026-10-21">
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn-spotify border-0">Отправить</button>
+          <button type="reset" class="btn btn-outline-secondary ms-2">Сбросить</button>
+        </div>
+      </div>
     </form>
 
-    <br> 
-    <h3>Предложить свою композицию</h3>
-    <form action="https://www.bing.com/search?" target="_blank">
+    <h2 class="mt-4">Предложить свою композицию</h2>
+    <form class="card p-4 mb-4" action="https://www.bing.com/search" target="_blank">
       <input type="hidden" name="q" value="Предложение трека для подборки">
-      <p>Название трека: <input type="text" name="track_title" value="Experience"></p>
-      <p>Исполнитель: <input type="text" name="artist" value="Ludovico Einaudi"></p>
-      <p>Длительность, мин: <input type="number" name="duration_min" value="5" min="1" max="60"></p>
-      <p>Раздел:
-        <input type="radio" name="section" value="classic" checked> Классика
-        <input type="radio" name="section" value="trendy"> Тренды
-        <input type="radio" name="section" value="niche"> Нишевые
-      </p>
-      <p>Подходит для:
-        <input type="checkbox" name="good_for" value="study" checked> учёбы
-        <input type="checkbox" name="good_for" value="work" checked> работы
-        <input type="checkbox" name="good_for" value="sleep"> сна
-      </p>
-      <p>Дата релиза: <input type="date" name="release_date" value="2013-01-14"></p>
-      <p>Код для изменения заявки: <input type="password" name="edit_code" value="1234"></p>
-      <p>
-        <input type="submit" value="Предложить">
-        <input type="reset" value="Сбросить">
-      </p>
+      <div class="row g-3">
+        <div class="col-12 col-md-6">
+          <label for="track_title" class="form-label">Название трека</label>
+          <input type="text" class="form-control" id="track_title" name="track_title" value="Experience">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="artist" class="form-label">Исполнитель</label>
+          <input type="text" class="form-control" id="artist" name="artist" value="Ludovico Einaudi">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="duration_min" class="form-label">Длительность, мин</label>
+          <input type="number" class="form-control" id="duration_min" name="duration_min" value="5" min="1" max="60">
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="release_date" class="form-label">Дата релиза</label>
+          <input type="date" class="form-control" id="release_date" name="release_date" value="2013-01-14">
+        </div>
+        <div class="col-12">
+          <p class="form-label mb-1">Раздел</p>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="section" id="section_classic" value="classic" checked>
+            <label class="form-check-label" for="section_classic">Классика</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="section" id="section_trendy" value="trendy">
+            <label class="form-check-label" for="section_trendy">Тренды</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="section" id="section_niche" value="niche">
+            <label class="form-check-label" for="section_niche">Нишевые</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="section" id="section_friends" value="friends">
+            <label class="form-check-label" for="section_friends">Друзья</label>
+          </div>
+        </div>
+        <div class="col-12">
+          <p class="form-label mb-1">Подходит для</p>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" name="good_for" id="good_study" value="study" checked>
+            <label class="form-check-label" for="good_study">учёбы</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" name="good_for" id="good_work" value="work" checked>
+            <label class="form-check-label" for="good_work">работы</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" name="good_for" id="good_sleep" value="sleep">
+            <label class="form-check-label" for="good_sleep">сна</label>
+          </div>
+        </div>
+        <div class="col-12 col-md-6">
+          <label for="edit_code" class="form-label">Код для изменения заявки</label>
+          <input type="password" class="form-control" id="edit_code" name="edit_code" value="1234">
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn-spotify border-0">Предложить</button>
+          <button type="reset" class="btn btn-outline-secondary ms-2">Сбросить</button>
+        </div>
+      </div>
     </form>
   </main>
 

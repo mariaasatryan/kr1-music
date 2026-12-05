@@ -99,3 +99,13 @@ nav a.active {
   object-fit: cover;
   border-radius: 50%;
 }
+
+.filter {
+  border: 0;
+  margin: 4px 2px;
+}
+
+.filter.active {
+  background: #F6E3A1;
+  color: black;
+}

@@ -13,7 +13,15 @@
 
   <main class="container">
     <h1 id="top">Подборка композиций для фокуса</h1>
-    <p>Классика, тренды из соцсетей, нишевые находки и советы друзей. Всего композиций: <span id="count" class="fw-bold">…</span></p>
+    <p>Классика, тренды из соцсетей, нишевые находки и советы друзей. Показано композиций: <span id="count" class="fw-bold">…</span></p>
+
+    <div class="text-center mb-4">
+      <button class="pill filter active" data-section="Все">Все</button>
+      <button class="pill filter" data-section="Классика">Классика</button>
+      <button class="pill filter" data-section="Тренды">Тренды</button>
+      <button class="pill filter" data-section="Нишевые">Нишевые</button>
+      <button class="pill filter" data-section="Друзья">Друзья</button>
+    </div>
 
     <div class="row g-4" id="tracks"></div>
 
