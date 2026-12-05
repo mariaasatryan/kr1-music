@@ -1,10 +1,7 @@
 const pages = [
   { href: "index.html",       title: "Главная" },
   { href: "index.html#mytop", title: "МойТоп" },
-  { href: "popular.html",     title: "Классика" },
-  { href: "trendy.html",      title: "Тренды" },
-  { href: "niche.html",       title: "Нишевые" },
-  { href: "friends.html",     title: "Друзья" },
+  { href: "tracks.html",      title: "Подборка" },
   { href: "forms.html",       title: "Связь" },
   { href: "passport.html",    title: "Паспорт" },
   { href: "task.html",        title: "Задача" }

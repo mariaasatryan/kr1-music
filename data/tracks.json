@@ -1,0 +1,98 @@
+[
+    {
+        "id": "p1",
+        "title": "Chopin: Nocturne No. 20 in C-Sharp Minor",
+        "author": "Frederic Chopin",
+        "section": "Классика",
+        "cover": "img/chopin.png",
+        "spotify": "https://open.spotify.com/track/2MSgFefjK0T7Iwjvr3OKqV?si=da79ef28d58f43b4"
+    },
+    {
+        "id": "p2",
+        "title": "Elegy In Commemoration of A.Khachaturyan",
+        "author": "Arno Babadjanian",
+        "section": "Классика",
+        "cover": "img/elegy.png",
+        "spotify": "https://open.spotify.com/track/5zjTgIREGR7185MBTczsor?si=58e3c93b4a2f4e77"
+    },
+    {
+        "id": "p3",
+        "title": "Щелкунчик. Вальс цветов",
+        "author": "Петр Ильич Чайковский",
+        "section": "Классика",
+        "cover": "img/shelk.png",
+        "spotify": "https://open.spotify.com/track/7v2dUTo5p48QSkjQDWbAsg?si=43df7306251f4e0c"
+    },
+    {
+        "id": "t1",
+        "title": "Succession - Main Theme",
+        "author": "The Blue Notes",
+        "section": "Тренды",
+        "cover": "img/succession.png",
+        "spotify": "https://open.spotify.com/track/3yayla5A1hK0RRgkaGuBlF?si=fadc4041bc5e4cd6"
+    },
+    {
+        "id": "t2",
+        "title": "Your Hands Are Cold - From \"Pride & Prejudice\" Soundtrack",
+        "author": "Dario Marianelli, Jean-Yves Thibaudet",
+        "section": "Тренды",
+        "cover": "img/pp.png",
+        "spotify": "https://open.spotify.com/track/1WwOPzaLEFcyZfZSPUWwSP?si=11fabaa2a36945cf"
+    },
+    {
+        "id": "t3",
+        "title": "Sirens",
+        "author": "Ludwig Goransson",
+        "section": "Тренды",
+        "cover": "img/odyssey.png",
+        "spotify": "https://open.spotify.com/track/6i7olOxVWLxv9khPk8tvBO?si=efca5c2e7dbf4307"
+    },
+    {
+        "id": "n1",
+        "title": "Mycelium",
+        "author": "Omar Enfedaque",
+        "section": "Нишевые",
+        "cover": "img/mycelium.png",
+        "spotify": "https://open.spotify.com/track/6p8IfvCDgybRXhxwqhiuqp?si=25c55c7049fe4cd2"
+    },
+    {
+        "id": "n2",
+        "title": "No Way",
+        "author": "Алексей Христенко",
+        "section": "Нишевые",
+        "cover": "img/noway.png",
+        "spotify": "https://open.spotify.com/track/4wdpm7TPo2G4Vm5pQlRlqs?si=756ec3540822447b"
+    },
+    {
+        "id": "n3",
+        "title": "Soul",
+        "author": "Mari Sarg",
+        "section": "Нишевые",
+        "cover": "img/soul.png",
+        "spotify": "https://open.spotify.com/track/7pAjIWsm6hN0WGttf9KU1B?si=2d82f2518fdd42a6"
+    },
+    {
+        "id": "f1",
+        "title": "American Beauty",
+        "author": "Thomas Newman",
+        "section": "Друзья",
+        "cover": "img/american.png",
+        "spotify": "https://open.spotify.com/track/6XJGpirOP4Bgurcvkdanxb?si=c0c924caa7bf482f"
+    },
+    {
+        "id": "f2",
+        "title": "Chubina - Slowed",
+        "author": "East Duo",
+        "section": "Друзья",
+        "cover": "img/chubina.png",
+        "spotify": "https://open.spotify.com/track/5hphuBmK2LHrQvd6gfc0uX?si=884b15ea48714eea"
+    },
+    {
+        "id": "f3",
+        "title": "Frostfire",
+        "author": "Harry Lightfoot",
+        "section": "Друзья",
+        "cover": "img/frostfire.png",
+        "spotify": "https://open.spotify.com/track/48FIhURdp9cLY1mRYp8tmv?si=a9d0e89572c6409f"
+    }
+]
