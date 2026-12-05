@@ -4,8 +4,7 @@ const pages = [
   { href: "tracks.html",      title: "Подборка" },
   { href: "program.html",     title: "Я и программа" },
   { href: "forms.html",       title: "Связь" },
-  { href: "passport.html",    title: "Паспорт" },
-  { href: "task.html",        title: "Задача" }
+  { href: "kr1/index.html",   title: "Сайт КР1" }
 ];
 
 const current = location.pathname.split("/").pop() || "index.html";
