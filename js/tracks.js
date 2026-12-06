@@ -22,7 +22,8 @@ fetch("data/tracks.json")
   .then(response => response.json())
   .then(tracks => {
     allTracks = tracks;
-    showTracks(allTracks);
+    const section = new URLSearchParams(location.search).get("section") || "Все";
+    applyFilter(section);
 
     if (location.hash) {
       location.replace(location.hash);
@@ -33,16 +34,24 @@ fetch("data/tracks.json")
       `<p class="warning">Треки не загрузились. Открой сайт через Live Server.</p>`;
   });
 
+function applyFilter(section) {
+  const button = document.querySelector(`.filter[data-section="${section}"]`);
+  if (!button) {
+    section = "Все";
+  }
+
+  document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
+  document.querySelector(`.filter[data-section="${section}"]`).classList.add("active");
+
+  if (section === "Все") {
+    showTracks(allTracks);
+  } else {
+    showTracks(allTracks.filter(t => t.section === section));
+  }
+}
+
 document.querySelectorAll(".filter").forEach(button => {
   button.addEventListener("click", () => {
-    document.querySelectorAll(".filter").forEach(b => b.classList.remove("active"));
-    button.classList.add("active");
-
-    const section = button.dataset.section;
-    if (section === "Все") {
-      showTracks(allTracks);
-    } else {
-      showTracks(allTracks.filter(t => t.section === section));
-    }
+    applyFilter(button.dataset.section);
   });
 });

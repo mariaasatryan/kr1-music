@@ -109,3 +109,18 @@ nav a.active {
   background: #F6E3A1;
   color: black;
 }
+
+.meme-big {
+  width: 600px;
+}
+
+@media (max-width: 576px) {
+  #grades-table {
+    font-size: 14px;
+  }
+
+  #grades-table th, 
+  #grades-table td {
+    padding: 4px;
+  }
+}
